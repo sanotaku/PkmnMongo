@@ -1,0 +1,14 @@
+{% extends "base/base.html" %}
+
+{% block contents %}
+
+<form hx-get="/api/pokemon" hx-target="#target">
+  <button class="btn btn-primary" type="submit">RUN</button>
+  <input type="text" name="enemy_pokemon_name">
+</form>
+
+<div class="row m-2">
+  <div id="target" class="col-lg-6"></div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title }}</title>
+
+  <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+
+    </nav>
+  </header>
+
+  <main class="container-fluid m-3">
+    {% block contents %}{% endblock %}
+  </main>
+
+  <footer>
+
+  </footer>
+
+  <!-- スクリプト -->
+  <script src="/static/js/bootstrap.min.js"></script>
+  <script src="/static/js/htmx.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<div class="card">
+  <div class="container-fluid p-3">
+    <div class="card-title">
+      <h3>{{ pokemon_name }}</h3>
+    </div>
+
+    <div class="card-body">
+      <ul>
+        {% for move_name in move_names %}
+          <p class="my-0">{{ move_name[0] }}</p>
+          <div class="progress mb-3" role="progressbar" aria-valuenow="{{move_name[1]}}" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: {{move_name[1]}}%">{{move_name[1]}}%</div>
+          </div>
+        {% endfor %}
+      </ul>
+    </div>
+
+  </div>
+</div>
